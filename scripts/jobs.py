@@ -31,7 +31,7 @@ PER_COMPANY = 8  # in one table, so that one employer does not fill it
 RETRY_AFTER = (2, 5, 15)
 
 SECTIONS = [
-    ("starters", "Internships and Entry Level", "Internships, trainee jobs and jobs for new graduates."),
+    ("starters", "Internships and Early Career", "Internships, trainee jobs, and jobs for new graduates or for people with up to three years of experience."),
     ("ai", "AI and Machine Learning", "AI engineers, machine learning, data science and research."),
     ("data", "Data and Analytics", "Data engineers, analysts and business intelligence."),
     ("software", "Software Engineering", "Backend, frontend, mobile, DevOps, testing and security."),
@@ -48,11 +48,15 @@ NO_PLACE = re.compile(r"hybrid|in[- ]office|on[- ]?site|distributed|flexible|mul
 REMOTE = re.compile(r"\b(remote|anywhere|work from home|wfh)\b", re.I)
 ELSEWHERE = re.compile(
     r"\b(australia|new zealand|japan|korea|china|taiwan|singapore|indonesia|philippines|vietnam|thailand|malaysia|emea|europe|uk|germany|france|"
-    r"us|usa|united states|canada|latam|americas|brazil|mexico)\b", re.I)
+    r"us|usa|au|nz|sg|united states|canada|latam|americas|brazil|mexico)\b", re.I)
 WORLD = re.compile(r"\b(anywhere|worldwide|global|globally|apac|asia)\b", re.I)
 
 ENTRY = re.compile(r"\b(interns?|internships?|trainees?|apprentice(ship)?|freshers?|new[- ]grads?|(new|recent|fresh) graduates?|graduate (engineer|software|program(me)?|trainee)|campus|university grad(uate)?|early careers?|entry[- ]level)\b", re.I)
-AI = re.compile(r"\b(ai|a\.i\.|ml|mlops|llms?|llmops|nlp|gen[- ]?ai|artificial intelligence|machine learning|deep learning|computer vision|generative|agentic|data scien(ce|tists?)|applied scientists?|research (scientists?|engineers?)|prompt engineers?|speech)\b", re.I)
+EARLY = re.compile(
+    r"\b(junior|jr|associate (software|data|ai|ml|cloud|platform|product|technical|technology|security|support|devops|qa|test|systems?|web|mobile)?\s*[\w ]{0,20}(engineer|developer|scientist|analyst)|"
+    r"(engineer|developer|analyst|scientist|sde|sdet|swe)[ -]*(i|1|l1)(?![\w/])|[01]\s*(-|–|to)\s*[123]\s*\+?\s*(years?|yrs?|yoe))\b", re.I)
+LATER = re.compile(r"\b(senior|sr|staff|lead|principal|manager|director|head|architect)\b", re.I)
+AI = re.compile(r"\b(ai|a\.i\.|ml|mlops|llms?|llmops|nlp|gen[- ]?ai|artificial intelligence|machine learning|deep learning|computer vision|generative|agentic|data scien(ce|tists?)|applied scientists?|research (scientists?|engineers?)|prompt engineers?|speech)\b(?<!threat research engineer)", re.I)
 DATA = re.compile(r"\b(data|analytics|analyst|bi|business intelligence|etl)\b", re.I)
 ROLE = re.compile(r"\b(engineers?|engineering|developers?|data scientists?|applied scientists?|research scientists?|(ai|ml|nlp|machine learning|decision) scientists?|architects?|programmers?|sdes?|sdets?|sre|devops|mlops|researchers?|qa|testers?|full[- ]?stack|back[- ]?end|front[- ]?end|android|ios|data analysts?|business intelligence|analytics|data science|machine learning)\b", re.I)
 NOT_TECH = re.compile(
@@ -66,7 +70,7 @@ NOT_TECH = re.compile(
 def classify(title: str) -> str | None:
     if NOT_TECH.search(title) or not ROLE.search(title):
         return None
-    if ENTRY.search(title):
+    if ENTRY.search(title) or (EARLY.search(title) and not LATER.search(title)):
         return "starters"
     if AI.search(title):
         return "ai"

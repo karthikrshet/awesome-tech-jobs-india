@@ -22,7 +22,10 @@ class Classify(unittest.TestCase):
     def test_sections(self):
         for title, section in {
             "Software Engineer Intern": "starters", "Graduate Engineer Trainee": "starters", "Machine Learning Intern - Engineering": "starters",
-            "New Grad Software Engineer 2027": "starters", "Senior AI Engineer": "ai", "Data Scientist II": "ai", "Applied Scientist, NLP": "ai",
+            "New Grad Software Engineer 2027": "starters", "SDE 1": "starters", "Data Engineer I (R-20408)": "starters", "Associate Data Scientist": "starters",
+            "Associate Technical Support Engineer(BBA/BA)": "starters", "Site Reliability Engineer (1 to 3 Years) - Pune": "starters", "Junior Developer": "starters",
+            "Senior Software Engineer I": "software", "Associate Staff Engineer": "software", "Software Engineer II": "software", "Technical Support Engineer I/II": "software",
+            "Associate Lead Data Scientist": "ai", "Backend Engineer (10-13 years)": "software", "Threat Research Engineer": "software", "Senior AI Engineer": "ai", "Data Scientist II": "ai", "Applied Scientist, NLP": "ai",
             "GenAI Developer": "ai", "Research Engineer": "ai", "Data Engineer": "data", "Senior Data Analyst": "data", "Analytics Engineer": "data",
             "SDE 2 - Backend": "software", "Android Developer": "software", "Site Reliability Engineer": "software", "QA Engineer": "software",
             "Security Engineer": "software", "Database Engineer": "software", "Engineering Manager": "software", "Internal Tools Engineer": "software",

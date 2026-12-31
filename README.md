@@ -23,7 +23,7 @@ Star this repository to find it again, and press **Watch** if you want to follow
 
 ## Contents
 
-- [Internships and Entry Level](#internships-and-entry-level)
+- [Internships and Early Career](#internships-and-early-career)
 - [AI and Machine Learning](#ai-and-machine-learning)
 - [Data and Analytics](#data-and-analytics)
 - [Software Engineering](#software-engineering)
@@ -34,9 +34,9 @@ Star this repository to find it again, and press **Watch** if you want to follow
 - [Add a Company](#add-a-company)
 - [More Awesome Lists](#more-awesome-lists)
 
-## Internships and Entry Level
+## Internships and Early Career
 
-Internships, trainee jobs and jobs for new graduates.
+Internships, trainee jobs, and jobs for new graduates or for people with up to three years of experience.
 
 <!-- starters:start -->
 | Company | Role | Location | Posted |
