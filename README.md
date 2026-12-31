@@ -7,7 +7,7 @@
 Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 90 days or that the company has closed drop out by themselves.
 
 <!-- count:start -->
-**Open jobs: 532. Companies hiring: 95.** Updated on 31 December 2026.
+**Open jobs: 532. Companies hiring: 95.** Updated on 01 January 2027.
 <!-- count:end -->
 
 <!-- summary:start -->
