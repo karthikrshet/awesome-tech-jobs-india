@@ -29,6 +29,7 @@ MAX_AGE_DAYS = 90
 ROWS = 100  # in one table
 PER_COMPANY = 8  # in one table, so that one employer does not fill it
 RETRY_AFTER = (2, 5, 15)
+INDIA_TIME = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 SECTIONS = [
     ("starters", "Internships and Early Career", "Internships, trainee jobs, and jobs for new graduates or for people with up to three years of experience."),
@@ -309,7 +310,7 @@ def main(argv: list[str]) -> int:
     if problems:
         print("Please fix this:\n" + "\n".join("- " + p for p in problems))
         return 1
-    today = dt.datetime.now(dt.timezone.utc).date()
+    today = dt.datetime.now(INDIA_TIME).date()
     wanted = companies if args.command == "update" else added_since(args.new_since, companies) if args.new_since else []
     with ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(lambda c: read_board(c, today), wanted))
