@@ -33,7 +33,7 @@ class Classify(unittest.TestCase):
 
     def test_other_jobs_are_left_out(self):
         for title in ("Account Executive", "AI Sales Engineer", "Technical Recruiter, Engineering", "Marketing Intern", "Office Manager",
-                      "Legal Counsel, AI", "Financial Data Analyst", "Civil Engineer", "Customer Success Engineer", "Designer"):
+                      "Legal Counsel, AI", "Scientist - Chemistry", "Financial Data Analyst", "Civil Engineer", "Customer Success Engineer", "Designer"):
             with self.subTest(title):
                 self.assertIsNone(jobs.classify(title))
 
@@ -59,6 +59,13 @@ class Boards(unittest.TestCase):
         self.assertEqual((first["posted"], first["places"]), ("2026-12-20", ["Pune"]))
         self.assertEqual((second["posted"], second["places"]), ("2026-12-31", [""]))
 
+    def test_greenhouse_city_in_the_offices(self):
+        short = {"jobs": [{"title": "SDE", "absolute_url": "https://a.example/1", "updated_at": "2026-12-20T10:00:00Z", "location": {"name": "Hybrid"}}]}
+        full = {"jobs": [{**short["jobs"][0], "offices": [{"name": "Bengaluru", "location": "Bengaluru, India"}]}]}
+        with mock.patch.object(jobs, "fetch", return_value=full) as fetched:
+            self.assertEqual(jobs.greenhouse(short, "acme")[0]["places"], ["Bengaluru, India"])
+        self.assertIn("content=true", fetched.call_args[0][0])
+
     def test_lever(self):
         data = [{"text": "SDE", "hostedUrl": "https://jobs.lever.co/acme/1", "createdAt": 1798675200000, "workplaceType": "remote", "country": "IN", "categories": {"location": "Pune", "allLocations": ["Pune", "Delhi"]}}]
         job = jobs.lever(data, "acme")[0]
@@ -76,6 +83,14 @@ class Boards(unittest.TestCase):
         data = {"content": [{"id": "77", "name": "SDE", "releasedDate": "2026-12-01T00:00:00.000Z", "location": {"city": "Chennai", "country": "in", "remote": False}}]}
         job = jobs.smartrecruiters(data, "Acme1")[0]
         self.assertEqual((job["url"], job["places"]), ("https://jobs.smartrecruiters.com/Acme1/77", ["Chennai, India"]))
+
+
+    def test_smartrecruiters_pages(self):
+        def job(n):
+            return {"id": str(n), "name": "SDE", "releasedDate": "2026-12-01T00:00:00Z", "location": {"city": "Pune", "country": "in"}}
+        with mock.patch.object(jobs, "fetch", side_effect=[{"content": [job(3)]}]) as fetched:
+            self.assertEqual(len(jobs.smartrecruiters({"totalFound": 3, "content": [job(1), job(2)]}, "Acme")), 3)
+        self.assertIn("offset=2", fetched.call_args[0][0])
 
 
 class Select(unittest.TestCase):

@@ -42,13 +42,14 @@ CITIES = (
     r"tamil nadu|haryana|uttar pradesh|kerala|gujarat"
 )
 INDIA = re.compile(rf"\b(india|{CITIES})\b", re.I)
+NO_PLACE = re.compile(r"hybrid|in[- ]office|on[- ]?site|distributed|flexible|multiple locations|", re.I)
 REMOTE = re.compile(r"\b(remote|anywhere|work from home|wfh)\b", re.I)
 WORLD = re.compile(r"\b(anywhere|worldwide|global|globally|apac|asia)\b", re.I)
 
 ENTRY = re.compile(r"\b(interns?|internships?|trainees?|apprentice(ship)?|freshers?|new[- ]grads?|(new|recent|fresh) graduates?|graduate (engineer|software|program(me)?|trainee)|campus|university grad(uate)?|early careers?|entry[- ]level)\b", re.I)
 AI = re.compile(r"\b(ai|a\.i\.|ml|mlops|llms?|llmops|nlp|gen[- ]?ai|artificial intelligence|machine learning|deep learning|computer vision|generative|agentic|data scien(ce|tists?)|applied scientists?|research (scientists?|engineers?)|prompt engineers?|speech)\b", re.I)
 DATA = re.compile(r"\b(data|analytics|analyst|bi|business intelligence|etl)\b", re.I)
-ROLE = re.compile(r"\b(engineers?|engineering|developers?|scientists?|architects?|programmers?|sdes?|sdets?|sre|devops|mlops|researchers?|qa|testers?|full[- ]?stack|back[- ]?end|front[- ]?end|android|ios|data analysts?|business intelligence|analytics|data science|machine learning)\b", re.I)
+ROLE = re.compile(r"\b(engineers?|engineering|developers?|data scientists?|applied scientists?|research scientists?|(ai|ml|nlp|machine learning|decision) scientists?|architects?|programmers?|sdes?|sdets?|sre|devops|mlops|researchers?|qa|testers?|full[- ]?stack|back[- ]?end|front[- ]?end|android|ios|data analysts?|business intelligence|analytics|data science|machine learning)\b", re.I)
 NOT_TECH = re.compile(
     r"\b(sales|account (executive|manager|director)|pre[- ]?sales|recruit\w*|talent|marketing|counsel|legal|customer success|business development|"
     r"payroll|finance|financial|accountant|accounting|human resources|hr|copywriter|content writer|civil|mechanical|electrical engineer|"
@@ -86,8 +87,16 @@ def day(value: object) -> str | None:
 
 
 def greenhouse(data: dict, board: str) -> list[dict]:
-    return [{"title": j["title"], "url": j["absolute_url"], "posted": day(j.get("first_published") or j.get("updated_at")),
-             "places": [(j.get("location") or {}).get("name") or ""], "remote": None, "country": ""} for j in data["jobs"]]
+    if any(NO_PLACE.fullmatch(((j.get("location") or {}).get("name") or "").strip()) for j in data["jobs"]) and not any("offices" in j for j in data["jobs"]):
+        # Some companies write only "Hybrid" as the place. The city is then in the offices, which need a longer answer.
+        data = fetch(BOARDS["greenhouse"][0].format(quote(board, safe="")) + "?content=true") or data
+    out = []
+    for j in data["jobs"]:
+        place = (j.get("location") or {}).get("name") or ""
+        offices = [o.get("location") or o.get("name") or "" for o in j.get("offices") or []] if NO_PLACE.fullmatch(place.strip()) else []
+        out.append({"title": j["title"], "url": j["absolute_url"], "posted": day(j.get("first_published") or j.get("updated_at")),
+                    "places": offices or [place], "remote": None, "country": ""})
+    return out
 
 
 def lever(data: list, board: str) -> list[dict]:
@@ -110,6 +119,16 @@ def ashby(data: dict, board: str) -> list[dict]:
 
 
 def smartrecruiters(data: dict, board: str) -> list[dict]:
+    if not data["content"] and not data.get("totalFound"):
+        # This board also answers for companies that do not exist, with an empty list.
+        print(f"{board}: SmartRecruiters has no jobs in India for this id. Check the spelling.")
+    content = list(data["content"])
+    while len(content) < min(data.get("totalFound") or 0, 1000):
+        page = fetch(BOARDS["smartrecruiters"][0].format(quote(board, safe="")) + f"&offset={len(content)}") or {}
+        if not page.get("content"):
+            break
+        content += page["content"]
+    data = {"content": content}
     out = []
     for j in data["content"]:
         where = j.get("location") or {}
@@ -161,6 +180,10 @@ def places_text(places: list[str]) -> str:
     return "; ".join(indian[:3]) + (f" and {len(indian) - 3} more" if len(indian) > 3 else "")
 
 
+def too_old(posted: str, today: dt.date) -> bool:
+    return (today - dt.date.fromisoformat(posted)).days > MAX_AGE_DAYS
+
+
 def select(company: dict, raw: list[dict], today: dt.date) -> list[dict]:
     """Keep the tech jobs in India, one line per title, newest first."""
     kept: dict[str, dict] = {}
@@ -168,7 +191,7 @@ def select(company: dict, raw: list[dict], today: dt.date) -> list[dict]:
         section = classify(job["title"])
         if not section or not job["posted"] or not in_india(job["places"], job["remote"], job["country"]):
             continue
-        if (today - dt.date.fromisoformat(job["posted"])).days > MAX_AGE_DAYS or urlsplit(job["url"]).scheme != "https":
+        if too_old(job["posted"], today) or urlsplit(job["url"]).scheme != "https":
             continue
         title = re.sub(r"\s+", " ", job["title"]).strip()
         same = kept.get(title.lower())
@@ -187,7 +210,10 @@ def read_board(company: dict, today: dt.date) -> tuple[dict, list[dict] | None, 
             return company, None, "has no public board with this id"
         raw = parse(data, company["id"])
         jobs = select(company, raw, today)
-        print(f"{company['name']}: {len(raw)} open, {len(jobs)} tech jobs in India")
+        place = sum(in_india(j["places"], j["remote"], j["country"]) for j in raw)
+        old = sum(bool(classify(j["title"]) and j["posted"] and in_india(j["places"], j["remote"], j["country"]) and too_old(j["posted"], today)) for j in raw)
+        examples = "; ".join(f"{j['title']} ({j['location']})" for j in jobs[:3])
+        print(f"{company['name']}: {len(raw)} open, {place} in India, {len(jobs)} new tech jobs, {old} older than {MAX_AGE_DAYS} days" + (f". {examples}" if examples else ""))
         return company, jobs, None
     except (urllib.error.URLError, TimeoutError, KeyError, TypeError, AttributeError, ValueError) as error:
         return company, None, f"could not be read ({type(error).__name__}: {error})"
@@ -279,7 +305,7 @@ def main(argv: list[str]) -> int:
         for company, found, _ in results:
             # A board that cannot be read today keeps the jobs of yesterday, until they are too old.
             jobs += found if found is not None else [
-                j for j in old if j["company"] == company["name"] and (today - dt.date.fromisoformat(j["posted"])).days <= MAX_AGE_DAYS]
+                j for j in old if j["company"] == company["name"] and not too_old(j["posted"], today)]
         jobs.sort(key=lambda j: (j["company"].lower(), j["title"].lower()))
         jobs.sort(key=lambda j: j["posted"], reverse=True)
         JOBS.write_text(json.dumps(jobs, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
