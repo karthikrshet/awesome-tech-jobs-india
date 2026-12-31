@@ -33,7 +33,8 @@ class Classify(unittest.TestCase):
 
     def test_other_jobs_are_left_out(self):
         for title in ("Account Executive", "AI Sales Engineer", "Technical Recruiter, Engineering", "Marketing Intern", "Office Manager",
-                      "Legal Counsel, AI", "Scientist - Chemistry", "Financial Data Analyst", "Civil Engineer", "Customer Success Engineer", "Designer"):
+                      "Legal Counsel, AI", "Scientist - Chemistry", "Financial Data Analyst", "Civil Engineer", "Customer Success Engineer", "Designer",
+                      "Senior Product Manager - Data Science", "Engineering Program Manager", "Plant Quality Engineer", "eAxle Validation Engineer"):
             with self.subTest(title):
                 self.assertIsNone(jobs.classify(title))
 
@@ -95,9 +96,13 @@ class Boards(unittest.TestCase):
 
 class Select(unittest.TestCase):
     def test_filters(self):
-        found = jobs.select(ACME, [raw(), raw(title="Recruiter"), raw(title="Old Engineer", posted="2026-09-01"), raw(title="Far Engineer", place="Berlin"),
+        found = jobs.select(ACME, [raw(), raw(title="Recruiter"), raw(title="Old Engineer", posted="2026-08-01"), raw(title="Far Engineer", place="Berlin"),
                                    raw(title="Undated Engineer", posted=None), raw(title="Odd Engineer", url="javascript:alert(1)")], TODAY)
         self.assertEqual([j["title"] for j in found], ["Backend Engineer"])
+
+    def test_remote_jobs_for_other_countries(self):
+        found = jobs.select(ACME, [raw(title="SecOps Engineer (Japan)", place="Remote, APAC"), raw(title="Spark Engineer", place="Remote, APAC"), raw(title="Accountant, US payroll systems")], TODAY)
+        self.assertEqual([j["title"] for j in found], ["Spark Engineer"])
 
     def test_one_line_for_the_same_title(self):
         found = jobs.select(ACME, [raw(place="Pune, India", posted="2026-12-01", url="https://example.com/old"), raw(), raw(place="Berlin")], TODAY)
@@ -138,7 +143,10 @@ class Readme(unittest.TestCase):
 
     def test_long_sections_are_cut(self):
         many = [{"company": "Acme", "title": f"Engineer {n}", "section": "software", "posted": "2026-12-30", "url": "https://example.com", "location": "Pune"} for n in range(130)]
-        self.assertIn("The newest 100 of 130 jobs", jobs.table(many))
+        self.assertIn("shows 8 of 130 jobs", jobs.table(many))
+        for n, job in enumerate(many):
+            job["company"] = f"Company {n % 20}"
+        self.assertIn("shows 100 of 130 jobs", jobs.table(many))
 
 
 class Fetch(unittest.TestCase):

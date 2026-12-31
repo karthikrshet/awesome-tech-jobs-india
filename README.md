@@ -4,7 +4,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/karthikrshet/awesome-tech-jobs-india?style=flat)](https://github.com/karthikrshet/awesome-tech-jobs-india/stargazers) [![Last commit](https://img.shields.io/github/last-commit/karthikrshet/awesome-tech-jobs-india)](https://github.com/karthikrshet/awesome-tech-jobs-india/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 60 days or that the company has closed drop out by themselves.
+Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 90 days or that the company has closed drop out by themselves.
 
 <!-- count:start -->
 <!-- count:end -->

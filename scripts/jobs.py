@@ -18,14 +18,16 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES, JOBS, README = ROOT / "companies.json", ROOT / "jobs.json", ROOT / "README.md"
-MAX_AGE_DAYS = 60
-ROWS = 100
+MAX_AGE_DAYS = 90
+ROWS = 100  # in one table
+PER_COMPANY = 8  # in one table, so that one employer does not fill it
 RETRY_AFTER = (2, 5, 15)
 
 SECTIONS = [
@@ -44,6 +46,9 @@ CITIES = (
 INDIA = re.compile(rf"\b(india|{CITIES})\b", re.I)
 NO_PLACE = re.compile(r"hybrid|in[- ]office|on[- ]?site|distributed|flexible|multiple locations", re.I)
 REMOTE = re.compile(r"\b(remote|anywhere|work from home|wfh)\b", re.I)
+ELSEWHERE = re.compile(
+    r"\b(australia|new zealand|japan|korea|china|taiwan|singapore|indonesia|philippines|vietnam|thailand|malaysia|emea|europe|uk|germany|france|"
+    r"us|usa|united states|canada|latam|americas|brazil|mexico)\b", re.I)
 WORLD = re.compile(r"\b(anywhere|worldwide|global|globally|apac|asia)\b", re.I)
 
 ENTRY = re.compile(r"\b(interns?|internships?|trainees?|apprentice(ship)?|freshers?|new[- ]grads?|(new|recent|fresh) graduates?|graduate (engineer|software|program(me)?|trainee)|campus|university grad(uate)?|early careers?|entry[- ]level)\b", re.I)
@@ -53,7 +58,9 @@ ROLE = re.compile(r"\b(engineers?|engineering|developers?|data scientists?|appli
 NOT_TECH = re.compile(
     r"\b(sales|account (executive|manager|director)|pre[- ]?sales|recruit\w*|talent|marketing|counsel|legal|customer success|business development|"
     r"payroll|finance|financial|accountant|accounting|human resources|hr|copywriter|content writer|civil|mechanical|electrical engineer|"
-    r"facilities|site engineer|field (service|application)|procurement|supply chain|tax|audit(or)?|risk analyst|credit)\b", re.I)
+    r"facilities|site engineer|field (service|application)|procurement|supply chain|tax|audit(or)?|risk analyst|credit|"
+    r"product (manager|management|lead|owner|director)|(program|programme|project|delivery) (manager|management|lead)|head of product|"
+    r"plant|manufacturing|production engineer|process engineer|mechatronics?|powertrain|e-?axle|vehicle|hydraulics?|emc|cad|pcb|battery|warehouse)\b", re.I)
 
 
 def classify(title: str) -> str | None:
@@ -174,6 +181,7 @@ def places_text(places: list[str]) -> str:
     for place in places:
         for part in re.split(r"\s*[;|/]\s*", place):
             part = re.sub(r"\s+", " ", part).strip(" ,-")
+            part = part[:1].upper() + part[1:]
             if part and part.lower() not in (n.lower() for n in names):
                 names.append(part)
     indian = [n for n in names if INDIA.search(n)] or names
@@ -191,6 +199,8 @@ def select(company: dict, raw: list[dict], today: dt.date) -> list[dict]:
         section = classify(job["title"])
         if not section or not job["posted"] or not in_india(job["places"], job["remote"], job["country"]):
             continue
+        if not any(INDIA.search(p) for p in job["places"]) and job["country"].lower() not in ("in", "ind", "india") and ELSEWHERE.search(job["title"]):
+            continue  # "Remote, APAC", but the title says that it is for Japan
         if too_old(job["posted"], today) or urlsplit(job["url"]).scheme != "https":
             continue
         title = re.sub(r"\s+", " ", job["title"]).strip()
@@ -246,11 +256,16 @@ def check_companies(companies: object) -> list[str]:
 
 def table(jobs: list[dict]) -> str:
     lines = ["| Company | Role | Location | Posted |", "|---|---|---|---|"]
-    for j in jobs[:ROWS]:
+    shown, seen = [], Counter()
+    for j in jobs:
+        seen[j["company"]] += 1
+        if seen[j["company"]] <= PER_COMPANY and len(shown) < ROWS:
+            shown.append(j)
+    for j in shown:
         url = quote(j["url"], safe=":/?#@!$&'*+,;=%~-._")
         lines.append(f"| {clean(j['company'])} | [{clean(j['title'])}]({url}) | {clean(j['location'])} | {dt.date.fromisoformat(j['posted']).strftime('%d %b')} |")
-    if len(jobs) > ROWS:
-        lines.append(f"\nThe newest {ROWS} of {len(jobs)} jobs. All of them are in [jobs.json](jobs.json).")
+    if len(jobs) > len(shown):
+        lines.append(f"\nThis table shows {len(shown)} of {len(jobs)} jobs, with the newest first and at most {PER_COMPANY} from one company. All of them are in [jobs.json](jobs.json).")
     return "\n".join(lines)
 
 
