@@ -46,7 +46,7 @@ If you see a fake job or a company that asks for money, [open an issue](https://
 
 ## How a job gets into the list
 
-The script [`scripts/jobs.py`](scripts/jobs.py) reads the public boards once a day. It keeps a job when the title is a tech job, the place is in India or the job is open to people anywhere, and it was posted in the last 60 days. The rules are simple word lists, so a job can land in the wrong section. Tell us when you see one, or improve the word lists and add the title to the tests:
+The script [`scripts/jobs.py`](scripts/jobs.py) reads the public boards once a day. It keeps a job when the title is a tech job, the place is in India or the job is open to people anywhere, and it was posted in the last 90 days. The rules are simple word lists, so a job can land in the wrong section. Tell us when you see one, or improve the word lists and add the title to the tests:
 
 ```bash
 python3 -m unittest discover -s tests
