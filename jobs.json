@@ -2,7 +2,7 @@
  {
   "company": "NielsenIQ",
   "title": "Associate Data Scientist",
-  "section": "ai",
+  "section": "starters",
   "posted": "2026-12-31",
   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542074",
   "location": "Pune, India"
@@ -18,7 +18,7 @@
  {
   "company": "NielsenIQ",
   "title": "Junior Technology Support Engineer",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-12-31",
   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517479",
   "location": "Pune, India"
@@ -314,7 +314,7 @@
  {
   "company": "MongoDB",
   "title": "Associate Technical Services Engineer, Cloud",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-12-23",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
   "location": "Bengaluru; Gurugram"
@@ -378,7 +378,7 @@
  {
   "company": "Dun & Bradstreet",
   "title": "Data Engineer I (R-20408)",
-  "section": "data",
+  "section": "starters",
   "posted": "2026-12-22",
   "url": "https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
   "location": "Hyderabad - India"
@@ -570,7 +570,7 @@
  {
   "company": "ChargePoint",
   "title": "Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-12-20",
   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002",
   "location": "IN-Karnataka-Bangalore"
@@ -1122,7 +1122,7 @@
  {
   "company": "PhonePe",
   "title": "Site Reliability Engineer (1 to 3 Years) - Pune",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-12-14",
   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588",
   "location": "Pune, India"
@@ -1434,7 +1434,7 @@
  {
   "company": "PhonePe",
   "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
-  "section": "data",
+  "section": "starters",
   "posted": "2026-12-08",
   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144",
   "location": "Bengaluru, India"
@@ -1466,7 +1466,7 @@
  {
   "company": "Sigmoid",
   "title": "DataOps Engineer I",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-12-08",
   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
   "location": "Bengaluru, Karnataka, India"
@@ -3656,14 +3656,6 @@
   "location": "Bengaluru"
  },
  {
-  "company": "Supabase",
-  "title": "Customer Solution Architect (AU, NZ, SG)",
-  "section": "software",
-  "posted": "2026-10-22",
-  "url": "https://jobs.ashbyhq.com/supabase/dca463e6-b6d0-4003-a30b-e0970a8dcee2",
-  "location": "Remote, APAC"
- },
- {
   "company": "Tower Research",
   "title": "Reliability Engineer II",
   "section": "software",
@@ -3818,7 +3810,7 @@
  {
   "company": "GitLab",
   "title": "Threat Research Engineer",
-  "section": "ai",
+  "section": "software",
   "posted": "2026-10-15",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
   "location": "Bangalore, India"
@@ -3946,7 +3938,7 @@
  {
   "company": "PhonePe",
   "title": "Network Delivery Engineer 1",
-  "section": "software",
+  "section": "starters",
   "posted": "2026-10-13",
   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004056",
   "location": "Pune, India"

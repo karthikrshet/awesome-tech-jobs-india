@@ -7,16 +7,16 @@
 Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 90 days or that the company has closed drop out by themselves.
 
 <!-- count:start -->
-**Open jobs: 533. Companies hiring: 95.** Updated on 31 December 2026.
+**Open jobs: 532. Companies hiring: 95.** Updated on 31 December 2026.
 <!-- count:end -->
 
 <!-- summary:start -->
 | Section | Open jobs |
 |---|---|
-| [Internships and Entry Level](#internships-and-entry-level) | 1 |
-| [AI and Machine Learning](#ai-and-machine-learning) | 79 |
-| [Data and Analytics](#data-and-analytics) | 53 |
-| [Software Engineering](#software-engineering) | 400 |
+| [Internships and Early Career](#internships-and-early-career) | 10 |
+| [AI and Machine Learning](#ai-and-machine-learning) | 77 |
+| [Data and Analytics](#data-and-analytics) | 51 |
+| [Software Engineering](#software-engineering) | 394 |
 <!-- summary:end -->
 
 Star this repository to find it again, and press **Watch** if you want to follow the changes. **Is your company hiring?** [Add it](#add-a-company) and its jobs appear here every day.
@@ -41,7 +41,16 @@ Internships, trainee jobs, and jobs for new graduates or for people with up to t
 <!-- starters:start -->
 | Company | Role | Location | Posted |
 |---|---|---|---|
+| NielsenIQ | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074) | Pune, India | 31 Dec |
+| NielsenIQ | [Junior Technology Support Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169517479) | Pune, India | 31 Dec |
+| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | Bengaluru; Gurugram | 23 Dec |
+| Dun & Bradstreet | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Hyderabad - India | 22 Dec |
+| ChargePoint | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | IN-Karnataka-Bangalore | 20 Dec |
+| PhonePe | [Site Reliability Engineer (1 to 3 Years) - Pune](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588) | Pune, India | 14 Dec |
+| PhonePe | [Site Reliability Engineer - Big Data (1 to 3 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144) | Bengaluru, India | 08 Dec |
+| Sigmoid | [DataOps Engineer I](https://job-boards.greenhouse.io/sigmoid/jobs/8936067002) | Bengaluru, Karnataka, India | 08 Dec |
 | SambaNova | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India | 04 Dec |
+| PhonePe | [Network Delivery Engineer 1](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004056) | Pune, India | 13 Oct |
 <!-- starters:end -->
 
 **[Back to top](#contents)**
@@ -53,7 +62,6 @@ AI engineers, machine learning, data science and research.
 <!-- ai:start -->
 | Company | Role | Location | Posted |
 |---|---|---|---|
-| NielsenIQ | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074) | Pune, India | 31 Dec |
 | NielsenIQ | [Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169518008) | Vadodara, India | 31 Dec |
 | NielsenIQ | [Principal Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169517888) | Vadodara, India; Pune, India | 31 Dec |
 | NielsenIQ | [Senior Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169517948) | Vadodara, India | 31 Dec |
@@ -75,6 +83,7 @@ AI engineers, machine learning, data science and research.
 | PhonePe | [Data Scientist (ML) - 3 to 5 years](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008594) | Bengaluru, India | 14 Dec |
 | Hevo Data | [Director of Engineering, Agentic Connectors](https://jobs.lever.co/hevodata/ac0280cd-321a-427f-b83a-f9827d6d415d) | Pune, Maharashtra | 12 Dec |
 | Anthropic | [Applied AI Architect, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507935008) | Bangalore, India | 11 Dec |
+| NielsenIQ | [Lead Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000166375070) | Pune, India | 10 Dec |
 | Bolna | [Data Scientist](https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0) | Bengaluru | 09 Dec |
 | Sigmoid | [DataOps / MLOps Engineer II](https://job-boards.greenhouse.io/sigmoid/jobs/8936127002) | Bengaluru, Karnataka, India | 08 Dec |
 | OpenAI | [Applied AI Engineer](https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a) | Delhi, India; Mumbai, India; Bangalore - Remote | 03 Dec |
@@ -118,7 +127,6 @@ AI engineers, machine learning, data science and research.
 | Cloudflare | [Data Scientist](https://boards.greenhouse.io/cloudflare/jobs/8275927?gh_jid=8275927) | Remote India | 22 Oct |
 | HighLevel | [Staff Engineer - AI Platform](https://jobs.lever.co/gohighlevel/9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47) | India | 16 Oct |
 | Ema | [Senior Security Engineer - Cloud & AI Platform](https://jobs.ashbyhq.com/ema/f0865fe6-cd4c-449e-a564-80acde241a4f) | India - Bengaluru | 15 Oct |
-| GitLab | [Threat Research Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8867649002) | Bangalore, India | 15 Oct |
 | Certa | [AI Engineer](https://jobs.ashbyhq.com/certa/da4d5879-d94d-4f8c-ada4-24bd955520e3) | India | 14 Oct |
 | HackerRank | [Deep Learning Research Engineer](https://job-boards.greenhouse.io/hackerrank/jobs/8273522) | Hybrid in Bangalore, India | 14 Oct |
 | PhonePe | [Data Scientist (3-5 years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003993) | Bengaluru, India | 13 Oct |
@@ -131,7 +139,7 @@ AI engineers, machine learning, data science and research.
 | Motive | [AI Engineer](https://job-boards.greenhouse.io/gomotive/jobs/8785039002) | Bangalore, India | 06 Oct |
 | HighLevel | [Lead/Staff Engineer - Applied AI](https://jobs.lever.co/gohighlevel/7dd65f11-f2f6-43fd-bff4-da44f959a47c) | India | 05 Oct |
 
-This table shows 77 of 79 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
+This table shows 76 of 77 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
 <!-- ai:end -->
 
 **[Back to top](#contents)**
@@ -149,7 +157,6 @@ Data engineers, analysts and business intelligence.
 | Wise | [Head of Analytics - APAC Risk & Controls](https://jobs.smartrecruiters.com/Wise/744000169219589) | Hyderabad, India | 29 Dec |
 | HighLevel | [Lead Backend Engineer - Platform Data](https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a) | India | 28 Dec |
 | Western Digital | [Principal Engineer, Data Analytics Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000168678599) | Bengaluru, India | 23 Dec |
-| Dun & Bradstreet | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Hyderabad - India | 22 Dec |
 | MongoDB | [Senior Data Analyst](https://www.mongodb.com/careers/job/?gh_jid=8237571) | Gurugram | 22 Dec |
 | Sutherland | [Engineer - Data & Analytics](https://jobs.smartrecruiters.com/Sutherland/744000168472459) | Bengaluru, India | 22 Dec |
 | Nium | [Senior Director, Analytics ( Risk & Compliance )](https://jobs.lever.co/nium/2b4e9ffb-097d-4a82-8483-b353364a8526) | Bangalore | 18 Dec |
@@ -162,7 +169,6 @@ Data engineers, analysts and business intelligence.
 | NielsenIQ | [Learning Analytics & Adoption Consultant](https://jobs.smartrecruiters.com/NielsenIQ/744000166297570) | Pune, India | 09 Dec |
 | Okta | [Principal Data Platform Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469682) | Bengaluru | 09 Dec |
 | MongoDB | [Director, Analytics](https://www.mongodb.com/careers/job/?gh_jid=8466524) | Gurugram; Bengaluru | 08 Dec |
-| PhonePe | [Site Reliability Engineer - Big Data (1 to 3 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144) | Bengaluru, India | 08 Dec |
 | Western Digital | [Data Platform Technical Leader /Technologist, Data Analytics Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000165930383) | Bengaluru, India | 08 Dec |
 | Coupang | [Senior Staff Data Security Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8394976) | Bengaluru | 07 Dec |
 | Western Digital | [Senior Manager, Data Analytics Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000165291130) | Bengaluru, India | 04 Dec |
@@ -207,7 +213,6 @@ Backend, frontend, mobile, DevOps, testing and security.
 <!-- software:start -->
 | Company | Role | Location | Posted |
 |---|---|---|---|
-| NielsenIQ | [Junior Technology Support Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169517479) | Pune, India | 31 Dec |
 | NielsenIQ | [Principal Software Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169495019) | Chennai, India | 31 Dec |
 | Databricks | [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Remote - India | 30 Dec |
 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002) | Mumbai, India; India | 30 Dec |
@@ -236,7 +241,6 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Sutherland | [Forward Deployed Engineer (FDE) - L3](https://jobs.smartrecruiters.com/Sutherland/744000168890109) | Chennai, India | 24 Dec |
 | Zscaler | [Principal DevOps Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5298621007) | Bangalore, IND | 24 Dec |
 | Dun & Bradstreet | [Software Engineer II (R-20443)](https://jobs.lever.co/dnb/e031bce4-b243-4e22-8649-d9d3267367d5) | Hyderabad - India | 23 Dec |
-| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | Bengaluru; Gurugram | 23 Dec |
 | Navan | [Fraud Decision Scientist](https://navan.com/careers/openings?gh_jid=8489856) | Bengaluru, IN | 23 Dec |
 | Samsara | [Product Support Engineer III](https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515) | Bengaluru - BLR2 | 23 Dec |
 | Tekion | [Senior Performance Engineer](https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9) | Bangalore HQ | 23 Dec |
@@ -260,7 +264,6 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Snowflake | [Senior Solution Engineer - GCC](https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1) | IN-Bangalore-MSO | 21 Dec |
 | Turing | [Senior Backend Engineer](https://job-boards.greenhouse.io/turing/jobs/6301875004) | Mumbai, Maharashtra, India | 21 Dec |
 | Zscaler | [Staff Threat Researcher](https://job-boards.greenhouse.io/zscaler/jobs/5295952007) | Bangalore, IND | 21 Dec |
-| ChargePoint | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | IN-Karnataka-Bangalore | 20 Dec |
 | Coupang | [Senior Staff Network Engineer - Wifi Architect](https://www.coupang.jobs/en/jobs/?gh_jid=8500197) | Bengaluru | 18 Dec |
 | LinkedIn | [Sr. Software Engineer - MSFT Dynamics](https://jobs.smartrecruiters.com/LinkedIn3/744000167822089) | Bengaluru, India | 18 Dec |
 | LinkedIn | [Staff Software Engineer - MSFT Dynamics](https://jobs.smartrecruiters.com/LinkedIn3/744000167821334) | Bengaluru, India | 18 Dec |
@@ -307,8 +310,11 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Yugabyte | [Staff SDET](https://job-boards.greenhouse.io/yugabyte/jobs/4733962006) | India | 15 Dec |
 | Zscaler | [Sr. Staff Software Development Engineer (C/C++/Linux/Networking)](https://job-boards.greenhouse.io/zscaler/jobs/5324364007) | Bangalore, IND | 15 Dec |
 | Addepar | [Software Engineer - Trading](https://job-boards.greenhouse.io/addepar1/jobs/8972729002) | Pune, India | 14 Dec |
+| Databricks | [Sr Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002) | Remote - India | 14 Dec |
+| Endava | [Applications Management-Senior DevOps Engineer](https://jobs.smartrecruiters.com/Endava/744000166872279) | Bengaluru, India | 14 Dec |
+| MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8476006) | Mumbai; Bengaluru | 14 Dec |
 
-This table shows 100 of 400 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
+This table shows 100 of 394 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
 <!-- software:end -->
 
 **[Back to top](#contents)**
