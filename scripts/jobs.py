@@ -42,7 +42,7 @@ CITIES = (
     r"tamil nadu|haryana|uttar pradesh|kerala|gujarat"
 )
 INDIA = re.compile(rf"\b(india|{CITIES})\b", re.I)
-NO_PLACE = re.compile(r"hybrid|in[- ]office|on[- ]?site|distributed|flexible|multiple locations|", re.I)
+NO_PLACE = re.compile(r"hybrid|in[- ]office|on[- ]?site|distributed|flexible|multiple locations", re.I)
 REMOTE = re.compile(r"\b(remote|anywhere|work from home|wfh)\b", re.I)
 WORLD = re.compile(r"\b(anywhere|worldwide|global|globally|apac|asia)\b", re.I)
 
