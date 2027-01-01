@@ -7,7 +7,7 @@
 Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 90 days or that the company has closed drop out by themselves.
 
 <!-- count:start -->
-**Open jobs: 531. Companies hiring: 95.** Updated on 01 January 2027.
+**Open jobs: 530. Companies hiring: 95.** Updated on 01 January 2027.
 <!-- count:end -->
 
 <!-- summary:start -->
@@ -16,7 +16,7 @@ Every link goes straight to the company, without a login, an agent or a fee. Job
 | [Internships and Early Career](#internships-and-early-career) | 10 |
 | [AI and Machine Learning](#ai-and-machine-learning) | 77 |
 | [Data and Analytics](#data-and-analytics) | 51 |
-| [Software Engineering](#software-engineering) | 393 |
+| [Software Engineering](#software-engineering) | 392 |
 <!-- summary:end -->
 
 Star this repository to find it again, and press **Watch** if you want to follow the changes. **Is your company hiring?** [Add it](#add-a-company) and its jobs appear here every day.
@@ -314,7 +314,7 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Endava | [Applications Management-Senior DevOps Engineer](https://jobs.smartrecruiters.com/Endava/744000166872279) | Bengaluru, India | 14 Dec |
 | MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8476006) | Mumbai; Bengaluru | 14 Dec |
 
-This table shows 100 of 393 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
+This table shows 100 of 392 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
 <!-- software:end -->
 
 **[Back to top](#contents)**
