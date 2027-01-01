@@ -43,7 +43,7 @@ Internships, trainee jobs, and jobs for new graduates or for people with up to t
 |---|---|---|---|
 | NielsenIQ | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074) | Pune, India | 31 Dec |
 | NielsenIQ | [Junior Technology Support Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169517479) | Pune, India | 31 Dec |
-| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511228) | Gurugram; Bengaluru | 23 Dec |
+| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | Bengaluru; Gurugram | 23 Dec |
 | Dun & Bradstreet | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Hyderabad - India | 22 Dec |
 | ChargePoint | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | IN-Karnataka-Bangalore | 20 Dec |
 | PhonePe | [Site Reliability Engineer (1 to 3 Years) - Pune](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588) | Pune, India | 14 Dec |
@@ -312,7 +312,7 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Addepar | [Software Engineer - Trading](https://job-boards.greenhouse.io/addepar1/jobs/8972729002) | Pune, India | 14 Dec |
 | Databricks | [Sr Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002) | Remote - India | 14 Dec |
 | Endava | [Applications Management-Senior DevOps Engineer](https://jobs.smartrecruiters.com/Endava/744000166872279) | Bengaluru, India | 14 Dec |
-| MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8476006) | Mumbai; Bengaluru | 14 Dec |
+| MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8484559) | Bengaluru; Mumbai | 14 Dec |
 
 This table shows 100 of 394 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
 <!-- software:end -->
