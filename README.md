@@ -7,7 +7,7 @@
 Every link goes straight to the company, without a login, an agent or a fee. Jobs that are older than 90 days or that the company has closed drop out by themselves.
 
 <!-- count:start -->
-**Open jobs: 530. Companies hiring: 95.** Updated on 01 January 2027.
+**Open jobs: 531. Companies hiring: 95.** Updated on 01 January 2027.
 <!-- count:end -->
 
 <!-- summary:start -->
@@ -16,7 +16,7 @@ Every link goes straight to the company, without a login, an agent or a fee. Job
 | [Internships and Early Career](#internships-and-early-career) | 10 |
 | [AI and Machine Learning](#ai-and-machine-learning) | 77 |
 | [Data and Analytics](#data-and-analytics) | 51 |
-| [Software Engineering](#software-engineering) | 392 |
+| [Software Engineering](#software-engineering) | 393 |
 <!-- summary:end -->
 
 Star this repository to find it again, and press **Watch** if you want to follow the changes. **Is your company hiring?** [Add it](#add-a-company) and its jobs appear here every day.
@@ -43,7 +43,7 @@ Internships, trainee jobs, and jobs for new graduates or for people with up to t
 |---|---|---|---|
 | NielsenIQ | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074) | Pune, India | 31 Dec |
 | NielsenIQ | [Junior Technology Support Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169517479) | Pune, India | 31 Dec |
-| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511228) | Gurugram; Bengaluru | 23 Dec |
+| MongoDB | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | Bengaluru; Gurugram | 23 Dec |
 | Dun & Bradstreet | [Data Engineer I (R-20408)](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) | Hyderabad - India | 22 Dec |
 | ChargePoint | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | IN-Karnataka-Bangalore | 20 Dec |
 | PhonePe | [Site Reliability Engineer (1 to 3 Years) - Pune](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588) | Pune, India | 14 Dec |
@@ -213,6 +213,7 @@ Backend, frontend, mobile, DevOps, testing and security.
 <!-- software:start -->
 | Company | Role | Location | Posted |
 |---|---|---|---|
+| PhonePe | [Product Solution Engineer (3 to 5)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009434) | Pune, India | 01 Jan |
 | NielsenIQ | [Principal Software Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169495019) | Chennai, India | 31 Dec |
 | Databricks | [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Remote - India | 30 Dec |
 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002) | Mumbai, India; India | 30 Dec |
@@ -270,7 +271,7 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Navan | [Senior Software Engineer (Frontend Fullstack)](https://navan.com/careers/openings?gh_jid=8499135) | Bengaluru, IN | 18 Dec |
 | Navan | [Staff Software Engineer](https://navan.com/careers/openings?gh_jid=8489883) | Bengaluru, IN | 18 Dec |
 | Pure Storage | [SDET, Portworx](https://job-boards.greenhouse.io/purestorage/jobs/8354808) | Bangalore, India | 18 Dec |
-| Turing | [Forward Deployed Engineer](https://job-boards.greenhouse.io/turing/jobs/6301629004) | Gurugram, Haryana, India; Mumbai, Maharashtra, India | 18 Dec |
+| Turing | [Forward Deployed Engineer](https://job-boards.greenhouse.io/turing/jobs/6301666004) | Mumbai, Maharashtra, India; Gurugram, Haryana, India | 18 Dec |
 | Zapier | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8) | India | 18 Dec |
 | Couchbase | [Technical Support Engineer II](https://job-boards.greenhouse.io/couchbaseinc/jobs/4733688006) | Bangalore, India | 17 Dec |
 | Endava | [Senior Infrastructure Engineer (Hybrid / Data Center)](https://jobs.smartrecruiters.com/Endava/744000167603389) | Bengaluru, India | 17 Dec |
@@ -312,9 +313,8 @@ Backend, frontend, mobile, DevOps, testing and security.
 | Addepar | [Software Engineer - Trading](https://job-boards.greenhouse.io/addepar1/jobs/8972729002) | Pune, India | 14 Dec |
 | Databricks | [Sr Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002) | Remote - India | 14 Dec |
 | Endava | [Applications Management-Senior DevOps Engineer](https://jobs.smartrecruiters.com/Endava/744000166872279) | Bengaluru, India | 14 Dec |
-| MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8476006) | Mumbai; Bengaluru | 14 Dec |
 
-This table shows 100 of 392 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
+This table shows 100 of 393 jobs, with the newest first and at most 8 from one company. All of them are in [jobs.json](jobs.json).
 <!-- software:end -->
 
 **[Back to top](#contents)**
