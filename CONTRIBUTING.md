@@ -31,18 +31,58 @@ git push -u origin add-acme
 
 Open the link that `git push` prints to create the pull request.
 
-## What gets accepted
+## Rules for a pull request
 
-- Companies that hire tech people in India, or remotely from anywhere.
-- Jobs on the board of the company itself. No recruitment agencies that hide the name of the employer.
-- Companies that do not ask applicants for money, at any step.
+1. **Star this repository first.** Pull requests are merged only after the star. The star does not decide if a project is good enough: every one is reviewed by the same rules.
+2. **Search first.** Look for the company in the README and in the open pull requests.
+3. **One company per pull request,** with the title `Add Acme`. Do not change other entries in it.
+4. **Say if it is yours,** or if you work for it. That is welcome, but it must be open.
+5. **AI tools are fine,** but read and test what you send. You answer for it.
+6. **Reply to the review.** A pull request without a reply for 30 days can be closed. You can open it again.
+
+## Rules for the company
+
+- It hires tech people in India, or remotely from anywhere.
+- **It never asks applicants for money,** not for registration, training, a laptop or anything else.
+- The jobs are real and open. No jobs that only collect resumes.
+- The name of the employer is visible. No recruitment agencies that hide it.
+- An unpaid internship says in its title that it is unpaid.
+- Jobs do not shut people out because of caste, religion, gender, age, disability or where they come from.
+- It does not ask for Aadhaar, PAN, bank details or passwords in an application.
+
+## GitHub rules
+
+Everyone here follows the [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and the [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines) of GitHub. In short:
+
+- **No spam.** No bulk pull requests, and no adverts in issues or comments.
+- **No fake activity.** No bought stars, no fake accounts and no automated starring.
+- **No false names.** Do not pretend to be a company, a maintainer or another person.
+- **No private information** about other people.
+- **Only share what you may share.** No stolen code, text, pictures or licence keys.
+- **No malware,** and nothing that helps to attack people or systems.
+- **Be respectful.** Criticise ideas, not people. No harassment and no discrimination.
+
+Comments that break these rules are hidden or deleted. People who go on are blocked, and serious cases are reported to GitHub.
+
+## Nobody can buy a place
+
+No payment, gift or favour gets a company into this list, keeps it there or moves it up.
+
+## What is checked before a merge
+
+1. The star, the order of the alphabet and duplicates.
+2. The board, which the automatic check reads once.
+3. The website of the company, to see that the board belongs to it.
+
+If something is missing, you get a comment that says what to change. After the fix, reply in the pull request and it is reviewed again.
 
 ## What gets removed
 
-- Companies that charge applicants, or that collect data without a real job.
+- Companies that ask for money, or that collect data without a real job. They are removed at once.
 - Boards that no longer exist.
+- Companies that break the GitHub rules.
 
-If you see a fake job or a company that asks for money, [open an issue](https://github.com/karthikrshet/awesome-tech-jobs-india/issues/new) and say what happened.
+If you see a fake job or a company that asks for money, [open an issue](https://github.com/karthikrshet/awesome-tech-jobs-india/issues/new/choose) and say what happened. Leave out private details about people.
 
 ## How a job gets into the list
 
