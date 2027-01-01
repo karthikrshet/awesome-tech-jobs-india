@@ -6,6 +6,7 @@ on:
     paths: [companies.json, "scripts/**", ".github/workflows/update.yml"]
   schedule:
     - cron: "23 1 * * *" # 06:53 in India
+    - cron: "41 9 * * *" # 15:11 in India, because GitHub sometimes skips a run
   workflow_dispatch:
 
 permissions:
