@@ -391,6 +391,14 @@ You can add any company that hires tech people in India and uses Greenhouse, Lev
 
 The jobs appear here after the next update. Do not edit the tables in this README, because they are written again every day. The [contributing guide](CONTRIBUTING.md) has the rules.
 
+**The rules in short**
+
+- Real and open jobs, with the name of the employer.
+- The company never asks applicants for money.
+- Unpaid internships say that they are unpaid.
+- Say if you work there.
+- No spam, no fake stars and no paid places. The [GitHub rules](CONTRIBUTING.md#github-rules) apply to everyone.
+
 **Does your company use another system?** [Open an issue](https://github.com/karthikrshet/awesome-tech-jobs-india/issues/new?template=add-a-company.md) with the link to its career page.
 
 **[Back to top](#contents)**
