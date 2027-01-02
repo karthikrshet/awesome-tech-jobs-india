@@ -6,6 +6,7 @@
 ## Checklist
 
 - [ ] I have starred this repository.
+- [ ] Optional: I follow the author, [karthikrshet](https://github.com/karthikrshet).
 - [ ] I read the rules in the contributing guide.
 - [ ] I added one line to `companies.json`, in the order of the alphabet.
 - [ ] The company hires tech people in India, or remotely from anywhere.

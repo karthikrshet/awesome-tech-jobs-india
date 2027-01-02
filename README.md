@@ -370,7 +370,7 @@ Open source, and free to use.
 
 You can add any company that hires tech people in India and uses Greenhouse, Lever, Ashby or SmartRecruiters.
 
-1. Star this repository.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet).
 2. Open the career page of the company and click on a job. The address shows the board and the id:
 
    | Address of the job | `board` | `id` |

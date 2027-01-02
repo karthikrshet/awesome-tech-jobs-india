@@ -4,7 +4,7 @@ Thanks for helping people find work.
 
 ## Add a company in the browser
 
-1. Star this repository, then open your pull request. Pull requests are merged only after the star.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet). Then open your pull request. Pull requests are merged only after the star.
 2. Find the board and the id in the address of any job of the company. The [README](README.md#add-a-company) has a table for this.
 3. [Open companies.json for editing](https://github.com/karthikrshet/awesome-tech-jobs-india/edit/main/companies.json) and add one line in the order of the alphabet:
 
@@ -33,7 +33,7 @@ Open the link that `git push` prints to create the pull request.
 
 ## Rules for a pull request
 
-1. **Star this repository first.** Pull requests are merged only after the star. The star does not decide if a project is good enough: every one is reviewed by the same rules.
+1. **Star this repository first.** Pull requests are merged only after the star. The star does not decide if a project is good enough: every one is reviewed by the same rules. Please also follow the author, [karthikrshet](https://github.com/karthikrshet), to see new lists and updates. That is a request, not a condition.
 2. **Search first.** Look for the company in the README and in the open pull requests.
 3. **One company per pull request,** with the title `Add Acme`. Do not change other entries in it.
 4. **Say if it is yours,** or if you work for it. That is welcome, but it must be open.
